@@ -1,4 +1,8 @@
-<h2 align="center">Hi there 👋, I'm Fahmi Hasan Asagaf!</h2>
+<h2 align="center">
+  Hi there 👋 
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGd0Yzljb3JobHh1cHU0ZTk1dWo4bGUwYmtjZWo4MTVwbnR0eGoxdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XsNAXQl1E8ig8MHAhf/giphy.gif" width="35" alt="hi gif"/>
+  , I'm Fahmi Hasan Asagaf!
+</h2>
 
 <p align="center">
   A passionate Web & Mobile Developer from Indonesia 🇮🇩  
