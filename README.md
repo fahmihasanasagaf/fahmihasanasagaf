@@ -9,7 +9,7 @@
 </p>
 
 ---
-
+< img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG14dGNqN2RyaTI3d3FpaGl1b2xsN3BhZmQydDVxZHF4ZzN6bTB1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ea74cjF0jieXu/giphy.gif" width="100" alt="hi gif/>
 ### 🚀 About Me  
 - 🌱 Currently learning **Flutter, Responsive Web Design, and Clean Code**  
 - 💻 I love creating modern UI and meaningful digital experiences  
