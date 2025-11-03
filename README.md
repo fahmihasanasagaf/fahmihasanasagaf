@@ -9,7 +9,7 @@
 ### 🚀 About Me
 - 🌱 I’m currently learning **Flutter, Web Development, and Clean Code Practices**
 - 💻 Actively working on academic & personal projects
-- 🎓 Studying at *Your University Name*
+- 🎓 Studying at Telkom University Purwokerto
 - ⚡ Fun fact: I love designing UIs and solving real-world problems through code
 
 ---
@@ -26,7 +26,7 @@
 ### 🧠 Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react,nodejs,flutter,dart,php,python,java,git,figma,xd,vscode,ai,ps" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react,nodejs,flutter,dart,php,python,java,git,figma,vscode" />
 </p>
 
 ---
