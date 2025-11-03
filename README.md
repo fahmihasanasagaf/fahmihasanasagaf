@@ -9,13 +9,20 @@
 </p>
 
 ---
-< img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG14dGNqN2RyaTI3d3FpaGl1b2xsN3BhZmQydDVxZHF4ZzN6bTB1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ea74cjF0jieXu/giphy.gif" width="100" alt="hi gif/>
+
 ### 🚀 About Me  
-- 🌱 Currently learning **Flutter, Responsive Web Design, and Clean Code**  
-- 💻 I love creating modern UI and meaningful digital experiences  
-- 🔧 Exploring **JavaScript**, **Dart**, and **API integration**  
-- 🎯 Focused on building real-world projects and continuous improvement  
-- ⚡ Fun fact: I enjoy improving designs until they “just feel right”  
+
+<p align="left">
+  🌱 Currently learning <b>Flutter, Responsive Web Design, and Clean Code</b> <br>
+  💻 I love creating modern UI and meaningful digital experiences <br>
+  🔧 Exploring <b>JavaScript</b>, <b>Dart</b>, and <b>API integration</b> <br>
+  🎯 Focused on building real-world projects and continuous improvement <br>
+  ⚡ Fun fact: I enjoy improving designs until they “just feel right”  
+</p>
+
+<p align="right">
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG14dGNqN2RyaTI3d3FpaGl1b2xsN3BhZmQydDVxZHF4ZzN6bTB1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ea74cjF0jieXu/giphy.gif" width="250" alt="About Me GIF"/>
+</p>
 
 ---
 
