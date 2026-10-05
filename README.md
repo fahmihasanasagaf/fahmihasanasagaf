@@ -10,7 +10,7 @@
 
 ---
 
-### 🚀 About Me  
+###  About Me  
 
 <div align="center">
 
@@ -21,10 +21,10 @@
       </td>
       <td align="center">
         <p align="center">
-          🌱 Currently learning <b>Flutter, Responsive Web Design, and Clean Code</b> <br>
-          💻 I love creating modern UI and meaningful digital experiences <br>
-          🔧 Exploring <b>JavaScript</b>, <b>Dart</b>, and <b>API integration</b> <br>
-          🎯 Focused on building real-world projects and continuous improvement <br>
+           Currently learning <b>Flutter, Responsive Web Design, and Clean Code</b> <br>
+           I love creating modern UI and meaningful digital experiences <br>
+           Exploring <b>JavaScript</b>, <b>Dart</b>, and <b>API integration</b> <br>
+           Focused on building real-world projects and continuous improvement <br>
           ⚡ Fun fact: I enjoy improving designs until they “just feel right”  
         </p>
       </td>
@@ -38,7 +38,7 @@
 
 ---
 
-### 📊 GitHub Stats & Languages
+###  GitHub Stats & Languages
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=fahmihasanasagaf&show_icons=true&theme=midnight-purple&hide_border=true" alt="GitHub Stats" height="160"/>
@@ -47,7 +47,7 @@
 
 ---
 
-### 🧠 Languages & Tools
+###  Languages & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter,dart,php,python,git,github,figma,vscode" />
@@ -55,7 +55,7 @@
 
 ---
 
-### 🌟 Profile Summary
+###  Profile Summary
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=fahmihasanasagaf&style=for-the-badge&color=blueviolet" alt="Profile views"/>
